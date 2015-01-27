@@ -89,6 +89,5 @@ You should extends <font color="#ff0000"><b>AbstractSerialCommand </b></font>for
 </tbody>
 </table>
 <br>
-Please&nbsp;reference&nbsp;<a href="https://sites.google.com/site/serialportsdk/showcase">ShowCase</a> for detail.<br>
 <br>
 </div>
