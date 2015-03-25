@@ -1,6 +1,7 @@
 Welcome to the JavaSerialPort wiki!
 
 
+
 [API](https://github.com/flylb1/JavaSerialPort/wiki/API)
 
 TestCase
