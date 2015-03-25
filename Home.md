@@ -1,6 +1,6 @@
 Welcome to the JavaSerialPort wiki!
 
-
+[OverAll Class Diagram](https://github.com/flylb1/JavaSerialPort/wiki/Class-Diagram)
 
 [API](https://github.com/flylb1/JavaSerialPort/wiki/API)
 
