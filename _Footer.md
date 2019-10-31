@@ -1,1 +1,1 @@
-Email:flylb1@gmail.com   Blog Link:[Technology & Life](http://flylbblog.duapp.com/index.php/project)
+Email:flylb1@gmail.com   
